@@ -4,13 +4,13 @@
 ```
 docker-project/
 ├── Dockerfile
-├── docker-compose.yml        # Docker Swarm (extra credit)
-├── k8s-deployment.yaml       # Kubernetes (extra credit)
+├── docker-compose.yml        # Docker Swarm 
+├── k8s-deployment.yaml       # Kubernetes 
 ├── scripts/
 │   └── process.py
 └── data/
-    ├── IF.txt                ← download from Canvas & place here
-    └── AlwaysRememberUsThisWay.txt  ← download from Canvas & place here
+    ├── IF.txt                
+    └── AlwaysRememberUsThisWay.txt  
 ```
 
 ---
@@ -50,16 +50,14 @@ just ran). Take a screenshot showing the container name and status.
 ---
 
 ## Step 5 — Export the Image as a TAR File
-Replace `YOURUSERNAME` with your email username (e.g., KANSKRI):
+Replace `YOURUSERNAME` with your email username (e.g., PAREKHVK):
 ```bash
 docker save word-counter:latest -o YOURUSERNAME.tar
 ```
 
-Upload `YOURUSERNAME.tar` to Canvas.
-
 ---
 
-## Extra Credit A — Docker Swarm (2 replicas)
+## Docker Swarm (2 replicas)
 ```bash
 # Initialise swarm (one-time)
 docker swarm init
@@ -73,7 +71,7 @@ docker service ps word-counter-stack_word-counter
 
 ---
 
-## Extra Credit B — Kubernetes (Docker Desktop)
+## Kubernetes (Docker Desktop)
 Enable Kubernetes in Docker Desktop → Settings → Kubernetes → Enable.
 
 ```bash
