@@ -1,0 +1,27 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: word-counter
+  labels:
+    app: word-counter
+spec:
+  replicas: 2          # two replicas as required
+  selector:
+    matchLabels:
+      app: word-counter
+  template:
+    metadata:
+      labels:
+        app: word-counter
+    spec:
+      containers:
+        - name: word-counter
+          image: word-counter:latest
+          imagePullPolicy: Never      # use locally built image (Docker Desktop)
+          volumeMounts:
+            - name: output-vol
+              mountPath: /home/data/output
+      restartPolicy: Always            # job-style: run once and exit
+      volumes:
+        - name: output-vol
+          emptyDir: {}

@@ -1,0 +1,14 @@
+version: "3.8"
+
+services:
+  word-counter:
+    image: word-counter:latest        # built locally — see README
+    deploy:
+      replicas: 2                     # two replicas as required
+      restart_policy:
+        condition: none               # container exits after running; don't restart forever
+    volumes:
+      - output_data:/home/data/output
+
+volumes:
+  output_data:

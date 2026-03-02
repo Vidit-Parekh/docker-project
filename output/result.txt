@@ -1,0 +1,24 @@
+=======================================================
+           DOCKER PROJECT — RESULTS
+=======================================================
+
+── Word Counts ─────────────────────────────────────────
+  IF.txt                  : 301 words
+  AlwaysRememberUsThisWay : 242 words
+  Grand Total             : 543 words
+
+── Top 3 Most Frequent Words in IF.txt ─────────────────
+  1. 'you' — 20 times
+  2. 'and' — 20 times
+  3. 'if' — 14 times
+
+── Top 3 Most Frequent Words in AlwaysRememberUsThisWay.txt
+   (contractions split into individual words) ──────────
+  1. 'i' — 15 times
+  2. 'the' — 13 times
+  3. 't' — 9 times
+
+── Network ─────────────────────────────────────────────
+  Container IP Address    : 172.17.0.2
+
+=======================================================

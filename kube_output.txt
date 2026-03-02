@@ -1,0 +1,3 @@
+NAME                            READY   STATUS      RESTARTS     AGE
+word-counter-6d85964744-jhc67   0/1     Completed   1 (4s ago)   7s
+word-counter-6d85964744-kqf9j   0/1     Completed   1 (4s ago)   7s
